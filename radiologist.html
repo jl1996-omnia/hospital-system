@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard - City Hospital</title><link rel="stylesheet" href="style.css"></head><body onload="guard();renderRole('radiologist','Dashboard','')"><div class="layout"><div class="sb" id="sb"></div><div class="content"><div class="topbar" id="topbar"></div><div class="page"><div class="sp greybg" style="padding:6px 14px"><div class="ptitle" style="margin-top:6px">Pending Radiology Requests <a href="radrequests.html">See All</a></div>
+<table class="srt"><tr><th>Patient Name</th><th>Type</th><th>Date</th><th>Status</th></tr>
+<tr><td>Ahmed Ibrahim</td><td>X-Ray</td><td>10 Nov 2025</td><td><span class="bg pk">Pending</span></td></tr>
+<tr><td>Fatma Hassan</td><td>CT Scan</td><td>9 Nov 2025</td><td><span class="bg lb">In Progress</span></td></tr>
+<tr><td>Sara Ali</td><td>MRI</td><td>8 Nov 2025</td><td><span class="bg gr">Completed</span></td></tr></table></div>
+<div class="sp greybg"><div class="ptitle" style="font-size:25px">Upload Report</div>
+<div class="upbox"><div class="ic">📦</div>Drag &amp; drop file here or click to upload<br><input type="file" id="file" hidden onchange="showFile(this)"><div id="upmsg" style="font-size:14px;color:#2a7de1"></div><button class="upbtn" style="border-radius:8px" onclick="pickFile()">Upload</button></div></div>
+</div></div></div><script src="script.js"></script></body></html>

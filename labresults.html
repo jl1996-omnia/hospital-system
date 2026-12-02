@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lab Results - City Hospital</title><link rel="stylesheet" href="style.css"></head>
+<body onload="guard();renderSide('labresults.html','');userCard()"><div class="layout"><div class="sb" id="sb"></div><div class="content" style="background:#fff">
+<div class="lr-top"><h1>Lab&nbsp; Results</h1><button class="dl" onclick="window.print()">⬇ Download PDF</button></div>
+<div class="info"><span>Patient: Lila Ahmed</span><span>ID: P-100324</span><span>Age: 25</span><span>Gender: Female</span><span>Last Visit: 12 Nov 2025</span></div>
+<div class="tc">
+<div class="tcard"><h3>Blood Test</h3><span class="ok">Last Result: Normal</span><div class="v">14.2<small>g/dL</small></div><p>Hemoglobin. Measured on Jun 10,2024</p><div class="dropi" style="background:#bcd9f7">💧</div></div>
+<div class="tcard"><h3>Sugar Test</h3><div class="hi">Last Result: High</div><div class="v">112 <small>mg/dL</small></div><p>Glucose. Measured on10 Nov 2025</p><div class="dropi" style="background:#fbb24e">💧</div></div></div>
+<div class="rt"><div class="hd"><b>Recent Test Results</b><span>showing 4 results</span></div>
+<table><thead><tr><th>Test Name</th><th>Date</th><th>Result</th><th>Normal Range</th><th>Status</th></tr></thead><tbody>
+<tr><td>💧 Hemoglobin</td><td>10 Nov 2025</td><td>14.2g/dL</td><td>13.5-17.5g/dL</td><td><span class="badge n">Normal</span></td></tr>
+<tr><td>🔬 White Blood Calls (WBC)</td><td>10 Nov 2025</td><td>11.2K/pL</td><td>4.0-10.0K/pL</td><td><span class="badge h">High</span></td></tr>
+<tr><td>🩸 Glucose</td><td>10 Nov 2025</td><td>112mg/dL</td><td>70-100mg/dL</td><td><span class="badge h">High</span></td></tr>
+<tr><td>🧬 Cholesterol</td><td>8 Nov 2025</td><td>185mg/dL</td><td>&lt;200mg/dL</td><td><span class="badge n">Normal</span></td></tr></tbody></table></div>
+<div class="lr-foot"><span>Showing 1-4 of 4 results</span><span>&lt;Previous &nbsp;&nbsp;&nbsp; <span class="nx">Next &gt;</span></span></div>
+</div></div><script src="script.js"></script></body></html>

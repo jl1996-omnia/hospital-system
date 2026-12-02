@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard - City Hospital</title><link rel="stylesheet" href="style.css"></head><body onload="guard();renderRole('lab','Dashboard','')"><div class="layout"><div class="sb" id="sb"></div><div class="content"><div class="topbar" id="topbar"></div><div class="page"><div class="sp"><div class="ptitle">Pending Lab Requests <a href="labrequests.html">See All</a></div>
+<table class="srt"><tr><th>Patient Name</th><th>Test Type</th><th>Date</th><th>Status</th></tr>
+<tr><td>Heba Mostafa</td><td>CBC</td><td>10 Nov 2025</td><td><span class="bg or">Pending</span></td></tr>
+<tr><td>Khaled Tarek</td><td>Blood Sugar</td><td>10 Nov 2025</td><td><span class="bg or">Pending</span></td></tr>
+<tr><td>Sara Ali</td><td>Lipid Profile</td><td>9 Nov 2025</td><td><span class="bg bl">In Progress</span></td></tr>
+<tr><td>Omar Khaled</td><td>Liver Function</td><td>9 Nov 2025</td><td><span class="bg bl">In Progress</span></td></tr></table></div>
+<div class="sp"><div class="ptitle" style="font-size:25px">Upload Result</div>
+<div class="upbox"><div class="ic">📦</div>Drag &amp; drop file here or<br>Click to upload<br><input type="file" id="file" hidden onchange="showFile(this)"><div id="upmsg" style="font-size:14px;color:#2a7de1"></div><button class="upbtn" onclick="pickFile()">Upload</button></div></div>
+</div></div></div><script src="script.js"></script></body></html>

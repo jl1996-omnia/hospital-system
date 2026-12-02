@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Users - City Hospital</title><link rel="stylesheet" href="style.css"></head><body onload="guard();renderRole('admin','Users','Users')"><div class="layout"><div class="sb" id="sb"></div><div class="content"><div class="topbar" id="topbar"></div><div class="page"><div class="sp"><div class="ptitle">Add User</div><div class="frm"><div><label>Full name</label><input id="un" placeholder="Full name"></div><div><label>Role</label><select id="ur"><option>Patient</option><option>Doctor</option><option>Nurse</option><option>Lab Technician</option><option>Radiologist</option><option>Pharmacist</option><option>Admin</option></select></div><button onclick="addUser()">Add User</button></div><div class="fmsg" id="fmsg"></div></div><div class="sp"><div class="ptitle">All Users</div><table class="srt" id="list"><thead><tr><th>Name</th><th>ID</th><th>Role</th><th>Status</th></tr></thead><tbody>
+<tr><td>Lila Ahmed</td><td>P-100324</td><td>Patient</td><td><span class="state green">Active</span></td></tr>
+<tr><td>Dr. Ahmed Hassan</td><td>D-100</td><td>Doctor</td><td><span class="state green">Active</span></td></tr>
+<tr><td>Dr. Emily Carter</td><td>D-101</td><td>Doctor</td><td><span class="state green">Active</span></td></tr>
+<tr><td>Dr. Sara Lee</td><td>D-102</td><td>Doctor</td><td><span class="state green">Active</span></td></tr>
+<tr><td>Admin Mona</td><td>A-100</td><td>Admin</td><td><span class="state green">Active</span></td></tr>
+<tr><td>Nurse Sara</td><td>N-100</td><td>Nurse</td><td><span class="state green">Active</span></td></tr>
+<tr><td>Lab Tech Ahmed</td><td>L-100</td><td>Lab Technician</td><td><span class="state green">Active</span></td></tr>
+<tr><td>Pharmacist Lina</td><td>PH-100</td><td>Pharmacist</td><td><span class="state green">Active</span></td></tr>
+<tr><td>Radiologist Dr Ahmed</td><td>R-100</td><td>Radiologist</td><td><span class="state green">Active</span></td></tr>
+</tbody></table></div></div></div></div><script src="script.js"></script></body></html>

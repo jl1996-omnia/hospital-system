@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Create Account - City Hospital</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="center-page"><div class="panel"><div class="brand"><div class="heart">+</div>City Hospital</div><h1>Create New Account</h1>
+<form onsubmit="register(event)" novalidate><div class="grid2">
+<div class="fg"><label>Full Name</label><input id="name" placeholder="Enter your full name"><div class="msg"></div></div>
+<div class="fg"><label>Email</label><input id="email" placeholder="Enter your email"><div class="msg"></div></div>
+<div class="fg"><label>Phone Number</label><input placeholder="+20"></div>
+<div class="fg"><label>Password</label><input id="p1" type="password" placeholder="Create a password"><div class="msg"></div></div>
+<div></div><div class="fg"><label>Confirm password</label><input id="p2" type="password" placeholder="Re-enter your password"><div class="msg"></div></div></div>
+<label style="font-size:22px">Role</label><small>Select your role</small>
+<div class="chips"><span class="chip on" onclick="pickChip(this)">Patient</span><span class="chip" onclick="pickChip(this)">Doctor</span><span class="chip" onclick="pickChip(this)">Nurse</span><span class="chip" onclick="pickChip(this)">Lab Technician</span><span class="chip" onclick="pickChip(this)">Radiology</span><span class="chip" onclick="pickChip(this)">Pharmacy</span><span class="chip" onclick="pickChip(this)">Admin</span></div>
+<button class="btn round full">Create Account</button><div class="ok">Account created. Redirecting to login...</div>
+<p style="text-align:center;margin-top:14px">Already have an account? <a class="back" href="login.html" style="font-size:inherit">Login</a></p></form></div></div>
+<script src="script.js"></script></body></html>

@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Returned Results - City Hospital</title><link rel="stylesheet" href="style.css"></head><body onload="guard();renderRole('doctor','Lab Requests','Returned Results','Lab, radiology, pharmacy and nurse results sent back to you');showRes()"><div class="layout"><div class="sb" id="sb"></div><div class="content"><div class="topbar" id="topbar"></div><div class="page"><div class="chips2"><span class="on" onclick="pickType('All',this)">All<i>6</i></span><span onclick="pickType('Lab',this)">Lab<i>2</i></span><span onclick="pickType('Radiology',this)">Radiology<i>2</i></span><span onclick="pickType('Pharmacy',this)">Pharmacy<i>1</i></span><span onclick="pickType('Nurse',this)">Nurse<i>1</i></span></div>
+<div class="docgrid" style="gap:24px">
+<div class="sp" style="width:690px;margin:0"><div class="ptitle" style="font-size:18px;color:#222;font-weight:600">Results sent back to you <span style="font-size:9px;font-weight:400">3 new since your last eview</span></div>
+<div class="rh"><span>Patient</span><span>Type</span><span>Test / Request</span><span>Date</span><span>Status</span></div>
+<div id="rrows"></div>
+<div style="display:flex;justify-content:space-between;align-items:center;font-size:13px;margin-top:14px"><span id="showing"></span><span><button class="bigbtn g" style="padding:6px 12px;font-size:13px">&lt; Previous</button> <button class="bigbtn g" style="padding:6px 16px;font-size:13px;margin-left:8px">Next&gt;</button></span></div></div>
+<div class="sp" style="flex:1;min-width:420px;margin:0"><div style="display:flex;justify-content:space-between;align-items:center"><b id="dtitle" style="font-size:20px"></b><span id="dbadge" class="nbadge" style="font-size:18px;padding:6px 20px"></span></div>
+<p id="dsub" style="font-size:18px;margin:14px 0"></p>
+<div class="kv"><span id="dwho"></span><span id="dwhoname"></span></div><div class="kv"><span>Requested by</span><span id="dby"></span></div><div class="kv"><span>Reported</span><span id="drep"></span></div>
+<p style="font-size:18px;margin:26px 14px 6px">Impression</p><p id="dtxt" style="font-size:18px;margin:0 14px 30px;min-height:56px"></p>
+<div style="display:flex;gap:30px;justify-content:center"><button class="bigbtn b">Open Full Report</button><button class="bigbtn g" onclick="sendToPatient(this)">➤ &nbsp;Send to Patient</button></div></div></div>
+<div class="sp"><div style="display:flex;justify-content:space-between;font-size:20px"><b>Waiting for results</b><span style="font-size:17px">3 open requests</span></div>
+<div class="waitcards" style="margin-top:20px"><div><b>Omar Khaled</b>CBC . Lab . requested 12 Nov 2025</div><div><b>Sara Ali</b>Vitals . Nurse . requested 12 Nov 2025</div><div><b>Fatma Hassan</b>Knee MRI report . Radiology . 10 Nov 2025</div></div></div>
+</div></div></div><script src="script.js"></script></body></html>

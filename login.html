@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Login - City Hospital</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="auth"><div class="left"><a class="back" href="index.html">← Back to Home</a><h1>Login</h1><p>Enter Your ID and password</p>
+<form onsubmit="login(event)" novalidate>
+<div class="fg"><label>ID / Username</label><input id="uid" placeholder="Enter your ID"><div class="msg"></div></div>
+<div class="fg"><label>Password</label><div class="pw"><input id="pw" type="password" placeholder="Enter your password"><span onclick="togglePw('pw')">👁</span></div><div class="msg"></div></div>
+<label>Select Role</label><select><option>Patient</option><option>Doctor</option><option>Nurse</option><option>Lab Technician</option><option>Radiology</option><option>Pharmacy</option><option>Admin</option></select>
+<label style="margin:20px 0"><input type="checkbox" checked style="width:auto"> Remember Me</label>
+<button class="btn full">Login</button></form>
+<p class="note">Patient login: ID <b>P-100324</b> / password <b>123456</b></p>
+<div class="links"><a href="forgot.html">Forgot Password?</a><a href="register.html">Create new account</a></div></div>
+<div class="right"><div class="heart">+</div><p style="margin-top:14px;font-size:34px">City Hospital</p><p>Hospital Management System</p><p style="margin-top:30px">Login to your account</p></div></div>
+<script src="script.js"></script></body></html>

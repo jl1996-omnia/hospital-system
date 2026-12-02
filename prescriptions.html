@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Prescriptions - City Hospital</title><link rel="stylesheet" href="style.css"></head><body onload="guard();renderSide('prescriptions.html','');userCard()"><div class="layout"><div class="sb" id="sb"></div><div class="content"><div class="pr">
+<div class="pr-top"><div><h1>My Prescriptions</h1><p>Manage and view your current and past prescriptions</p></div><div class="search">🔍 <input id="sq" placeholder="Search prescriptions..." oninput="searchPres()"></div></div>
+<div class="stats3">
+<div class="sbox">💊 Active Prescriptions<b>3</b><small class="green">+1 this month</small></div>
+<div class="sbox">✅ Completed<b>12</b><small>Last 6 months</small></div>
+<div class="sbox">❗ Refills Ready<b>1</b><small class="orange">Ready to refill</small></div></div>
+<div class="filters"><span class="fbtn on" onclick="filterPres('all',this)">All</span><span class="fbtn" onclick="filterPres('active',this)">Active</span><span class="fbtn" onclick="filterPres('done',this)">Completed</span><button class="newreq" onclick="alert('Request sent')">+New Request</button></div>
+<div class="plist">
+<div class="pcard first" data-s="active"><div class="ph"><div><h3>Dr. Emily Carter</h3><div class="pd">Prescribed: Sep 10, 2025</div></div><span class="chipa">Active</span></div>
+<div class="ln"><b>Medicines:</b> • Lisinopril 10mg - for blood pressure management</div><div class="ln"><b>Dosage:</b> • Once daily, morning - 30 days supply</div>
+<div class="bt"><button>👁 View Details</button><button class="dw">⬇ Download</button></div></div>
+<div class="pcard" data-s="active"><div class="ph"><div><h3>Dr. Ahmed Hassan</h3><div class="pd">Prescribed: Sep 05, 2025</div></div><span class="chipa o">Active</span></div>
+<div class="ln"><b>Medicines:</b> • Metformin 500mg - for type 2 diabetes</div><div class="ln"><b>Dosage:</b> • Twice daily, with meals - 60 day supply</div>
+<div class="bt"><button>👁 View Details</button><button class="dw">⬇ Download</button></div></div>
+<div class="pcard" data-s="done"><div class="ph"><div><h3>Dr. Sarah Lee</h3><div class="pd">Prescribed: Aug 22, 2025</div></div><span class="chipa g">Completed</span></div>
+<div class="ln"><b>Medicines:</b> • Ibuprofen 200mg - for pain/ inflammation</div><div class="ln"><b>Dosage:</b> • As needed for pain - 10 day supply</div>
+<div class="bt"><button>👁 View Details</button><button class="dw">⬇ Download</button></div></div>
+</div></div></div></div><script src="script.js"></script></body></html>

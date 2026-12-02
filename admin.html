@@ -1,0 +1,29 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard - City Hospital</title><link rel="stylesheet" href="style.css"></head><body onload="guard();renderRole('admin','Dashboard','Dashboard')"><div class="layout"><div class="sb" id="sb"></div><div class="content"><div class="topbar" id="topbar"></div><div class="page"><p class="wel">Welcome back, Mona - here's what's happening at the hospital today.</p>
+<div class="stats4">
+<div class="sc"><div class="l">👥 Total Patients</div><b>48,250</b><small>+8.2% from last month</small></div>
+<div class="sc"><div class="l">🩺 Total Staff</div><b>214</b><small>+6 new this month</small></div>
+<div class="sc"><div class="l">📆 Today’s Appointments</div><b>128</b><small style="color:#2a7de1">42 upcoming today</small></div>
+<div class="sc"><div class="l">🛏️ Occupied Beds</div><b>104/148</b><div class="meter"><i></i></div><small style="color:#222">70.3%occupancy</small></div></div>
+<div class="twocol">
+<div class="sp" style="width:380px"><b>Appointments(Last 30 Days)</b><br><span style="font-size:13px">Daily appointments trend</span>
+<svg viewBox="0 0 340 180" width="100%"><g stroke="#ddd"><line x1="30" y1="10" x2="330" y2="10"/><line x1="30" y1="35" x2="330" y2="35"/><line x1="30" y1="60" x2="330" y2="60"/><line x1="30" y1="85" x2="330" y2="85"/><line x1="30" y1="110" x2="330" y2="110"/><line x1="30" y1="135" x2="330" y2="135"/><line x1="30" y1="160" x2="330" y2="160"/></g>
+<g font-size="9" fill="#333"><text x="2" y="13">200</text><text x="2" y="38">150</text><text x="2" y="63">130</text><text x="2" y="88">100</text><text x="2" y="113">70</text><text x="2" y="138">50</text><text x="2" y="163">10</text>
+<text x="30" y="176">sat1</text><text x="70" y="176">sun2</text><text x="108" y="176">thur6</text><text x="148" y="176">mon10</text><text x="188" y="176">wed12</text><text x="228" y="176">mon17</text><text x="266" y="176">tues25</text><text x="298" y="176">fri28</text></g>
+<polyline fill="none" stroke="#111" stroke-width="1.5" points="38,160 62,110 100,80 135,62 165,25 200,45 235,80 268,110 322,30"/></svg></div>
+<div class="sp" style="width:290px"><b>Patients by Department</b><br><span style="font-size:10px">Distribution</span>
+<div style="display:flex;justify-content:space-between;font-size:13px;margin-top:6px"><span>Medicine<br>62%</span><span>Surgery<br>38%</span></div>
+<div class="donutbox"><div>48,250<small>Total Patients</small></div></div>
+<div style="font-size:12px"><span style="color:#17b04a">●</span>Medicine - 29,915 Patients <span style="color:#17b04a">●</span>Surgery- 18,335 Patients</div></div></div>
+<div class="twocol">
+<div class="sp" style="flex:1.4;min-width:520px"><b style="font-size:18px">Recent Activity</b><br><span style="font-size:13px">Latest system activities</span>
+<div class="act" style="margin-top:10px;border-top:0;font-weight:600"><span>Activity</span><span>User</span><span>Time</span><span>Status</span></div>
+<div class="act"><span class="who2"><i>👩</i>New Patient registered - Salma Hassan</span><span style="font-weight:600">Mariem Ahmed</span><span>Today, 10:42 AM</span><span><span class="pillst a">Active</span></span></div>
+<div class="act"><span class="who2"><i>🧑</i>Doctor schedule updeted-Dr. Ahmed Hassan</span><span style="font-weight:600">Admin Mona</span><span>Today, 9:15 AM</span><span><span class="pillst a">Active</span></span></div>
+<div class="act"><span class="who2"><i>👩</i>Appointment cancelled -Appt #1042</span><span style="font-weight:600">Nour Ahmed</span><span>Yesterday, 4:30 PM</span><span><span class="pillst c">Cancelled</span></span></div>
+<div class="act"><span class="who2"><i>👩</i>New staff request submitted</span><span style="font-weight:600">Aya Mohamed</span><span>Yesterday, 2:10 PM</span><span><span class="pillst p">Pending Approval</span></span></div></div>
+<div class="sp" style="flex:1;min-width:380px"><b style="font-size:16px">Alerts &amp; Quick Actions</b><p style="margin-top:10px;font-weight:600">🔔Alerts</p>
+<div class="alert"><span style="font-size:26px">⚠️</span><div><b>Drug expiry</b><span>Amoxicillin 500mg expires in 5 days</span></div></div>
+<div class="alert"><span style="font-size:26px">⚠️</span><div><b>Pending approvals</b><span>3 new doctor applications awaiting review</span></div></div>
+<b>Quick Actions</b>
+<div class="qbtns"><a class="fill" href="adminusers.html">+ &nbsp;Add User</a><a href="admindeps.html">+ Add Department</a><a href="adminreports.html">📄 Generate Report</a></div></div></div>
+</div></div></div><script src="script.js"></script></body></html>
